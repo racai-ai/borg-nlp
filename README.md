@@ -1,5 +1,9 @@
 # borg_nlp
 
+[![Downloads](https://pepy.tech/badge/borg-nlp)](https://pepy.tech/project/borg-nlp) [![Downloads](https://pepy.tech/badge/borg-nlp/month)](https://pepy.tech/project/borg-nlp/month) ![Weekly](https://img.shields.io/pypi/dw/borg-nlp.svg) ![daily](https://img.shields.io/pypi/dd/borg-nlp.svg)
+![Version](https://badge.fury.io/py/borg-nlp.svg) [![Python 3](https://img.shields.io/badge/python-3-blue.svg)](https://www.python.org/downloads/release/python-360/) [![GitHub stars](https://img.shields.io/github/stars/racai-ai/borg-nlp.svg?style=social&label=Star&maxAge=2592000)](https://github.com/racai-ai/borg-nlp/stargazers/)
+
+
 ## 1. Introduction
 
 `borg_nlp` is a Python NLP pipeline for tokenization, multiword-token
@@ -59,7 +63,7 @@ sentences = pipeline("The cat sat on the mat.")
 ```
 
 The model directory contains one folder per component. Without `model_path`,
-`nlp("en")` looks under `~/.borg_cube/en/`.
+`nlp("en")` looks under `~/.borg_nlp/en/`.
 
 ### Hugging Face models
 
@@ -105,14 +109,14 @@ pass `show_progress=False` to disable them.
 Install the latest source directly:
 
 ```sh
-python -m pip install "git+https://github.com/tiberiu44/borg-cube.git#egg=borg_nlp"
+python -m pip install "git+https://github.com/racai-ai/borg-nlp.git#egg=borg_nlp"
 ```
 
 For development, clone the repository and install it in editable mode:
 
 ```sh
-git clone https://github.com/tiberiu44/borg-cube.git
-cd borg-cube
+git clone https://github.com/racai-ai/borg-nlp.git
+cd borg-nlp
 python -m pip install -e .
 ```
 
