@@ -9,7 +9,7 @@ with open("requirements.txt") as f:
 
 setup(
     name="borg-nlp",
-    version="0.1.3",
+    version="0.1.4",
     description="A complete NLP processing pipeline using DeBERTa-v3 and adapters",
     long_description=readme,
     long_description_content_type="text/markdown",
