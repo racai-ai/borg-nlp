@@ -171,7 +171,7 @@ device does not support BF16 autocast, inference warns and uses float32.
 
 ## 4. Paper to cite
 
-* **[From Raw Text to Universal Dependencies Revisited: Monolingual Versus Multilingual Models Using Parameter-Efficient Training](https://arxiv...)**, Boroș, Tiberiu and Chivereanu, Radu, Proceedings of the 21st The 21st International Conference on Linguistic Resources and Tools for Natural Language Processing (CONSILR), December 2026 
+* **[From Raw Text to Universal Dependencies Revisited: Monolingual Versus Multilingual Models Using Parameter-Efficient Training](https://github.com/racai-ai/borg-nlp/raw/refs/heads/main/docs/consilr-paper.pdf)**, Boroș, Tiberiu and Chivereanu, Radu, Proceedings of the 21st The 21st International Conference on Linguistic Resources and Tools for Natural Language Processing (CONSILR), December 2026 
 
 or, in bibtex format: 
 
@@ -183,6 +183,6 @@ or, in bibtex format:
   month     = {December},
   year      = {2026},
   address   = {Galati, Romania},
-  url       = {http://www.arxiv....}
+  url       = {https://github.com/racai-ai/borg-nlp/raw/refs/heads/main/docs/consilr-paper.pdf}
 }
 ```
