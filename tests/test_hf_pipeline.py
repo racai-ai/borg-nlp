@@ -129,6 +129,11 @@ class TestHuggingFacePipeline(unittest.TestCase):
             ):
                 self.assertTrue((output_dir / name).is_file(), name)
             self.assertFalse((output_dir / "tagger").exists())
+            readme = Path(__file__).resolve().parents[1] / "README.md"
+            self.assertEqual(
+                (output_dir / "README.md").read_text(encoding="utf-8"),
+                readme.read_text(encoding="utf-8"),
+            )
 
     def test_export_needs_no_local_adapter_checkpoints(self):
         with tempfile.TemporaryDirectory() as temp_dir:

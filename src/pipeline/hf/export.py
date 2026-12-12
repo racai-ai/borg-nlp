@@ -91,19 +91,5 @@ def export_hf_repo(
     hub_model = BorgHFModel(hub_config)
     hub_model.save_pretrained(str(output_path), safe_serialization=False)
 
-    (output_path / "README.md").write_text(
-        "# Borg Cube\n\n"
-        "This is the pipeline for the BORG Natural Language Processing "
-        "framework. For more support, you can go to the official "
-        "repo(https://github.com/racai-ai/borg-nlp) and/or use the standalone "
-        "PIP package (borg-nlp)\n\n"
-        "**Before proceeding**: You will need the following packages "
-        "installed: `adapters` `torch` `protobuf` `sentencepiece>=0.1.99`\n\n"
-        "```python\n"
-        "from transformers import pipeline\n\n"
-        'nlp = pipeline(model="racai/borg", trust_remote_code=True)\n'
-        'result = nlp("Your input text here")\n'
-        "```\n",
-        encoding="utf-8",
-    )
+    shutil.copyfile(package_root / "README.md", output_path / "README.md")
     return output_path

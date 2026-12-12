@@ -1,12 +1,18 @@
+from pathlib import Path
+
 from setuptools import setup, find_packages
+
+readme = Path(__file__).with_name("README.md").read_text(encoding="utf-8")
 
 with open("requirements.txt") as f:
     install_requires = [line.strip() for line in f if line.strip() and not line.startswith("#")]
 
 setup(
     name="borg-nlp",
-    version="0.1.2",
+    version="0.1.3",
     description="A complete NLP processing pipeline using DeBERTa-v3 and adapters",
+    long_description=readme,
+    long_description_content_type="text/markdown",
     packages=find_packages(include=["borg", "src", "src.*", "eval"]),
     package_data={"src.pipeline.hf": ["config.json"]},
     entry_points={
