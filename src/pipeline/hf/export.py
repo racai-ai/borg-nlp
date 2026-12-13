@@ -91,5 +91,16 @@ def export_hf_repo(
     hub_model = BorgHFModel(hub_config)
     hub_model.save_pretrained(str(output_path), safe_serialization=False)
 
-    shutil.copyfile(package_root / "README.md", output_path / "README.md")
+    readme = (package_root / "README.md").read_text(encoding="utf-8")
+    (output_path / "README.md").write_text(
+        "---\n"
+        "license: apache-2.0\n"
+        "library_name: transformers\n"
+        "tags:\n"
+        "- borg-nlp\n"
+        "- custom-code\n"
+        "---\n\n"
+        f"{readme}",
+        encoding="utf-8",
+    )
     return output_path

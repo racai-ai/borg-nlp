@@ -130,10 +130,15 @@ class TestHuggingFacePipeline(unittest.TestCase):
                 self.assertTrue((output_dir / name).is_file(), name)
             self.assertFalse((output_dir / "tagger").exists())
             readme = Path(__file__).resolve().parents[1] / "README.md"
-            self.assertEqual(
-                (output_dir / "README.md").read_text(encoding="utf-8"),
-                readme.read_text(encoding="utf-8"),
+            exported_readme = (output_dir / "README.md").read_text(
+                encoding="utf-8"
             )
+            self.assertTrue(exported_readme.startswith("---\n"))
+            self.assertIn("license: apache-2.0\n", exported_readme)
+            self.assertIn("library_name: transformers\n", exported_readme)
+            self.assertTrue(exported_readme.endswith(
+                readme.read_text(encoding="utf-8")
+            ))
 
     def test_export_needs_no_local_adapter_checkpoints(self):
         with tempfile.TemporaryDirectory() as temp_dir:
