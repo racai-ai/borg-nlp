@@ -2,6 +2,9 @@
 name: Bug report
 about: Report a bug and how to reproduce it
 title: "[Bug]: "
+labels: ''
+assignees: ''
+
 ---
 
 ## What happened?

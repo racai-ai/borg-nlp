@@ -2,6 +2,9 @@
 name: Feature request
 about: Suggest an improvement
 title: "[Feature]: "
+labels: ''
+assignees: ''
+
 ---
 
 ## What problem would this solve?

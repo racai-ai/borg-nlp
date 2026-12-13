@@ -2,12 +2,16 @@
 name: Language request
 about: Request support for a language
 title: "[Language]: "
+labels: ''
+assignees: ''
+
 ---
 
 ## Language
 
-Name and language code, if known:
+Name and language code (if known):
+Link to UD-style training resources:
 
-## Example and use case
+## Anything special to mention
 
-Provide a short example and describe what you'd like to do with this language:
+Provide any special details that might help us (SOTA status etc.).
