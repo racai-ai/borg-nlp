@@ -134,8 +134,13 @@ class TestHuggingFacePipeline(unittest.TestCase):
                 encoding="utf-8"
             )
             self.assertTrue(exported_readme.startswith("---\n"))
+            self.assertIn("- multilingual\n", exported_readme)
             self.assertIn("license: apache-2.0\n", exported_readme)
             self.assertIn("library_name: transformers\n", exported_readme)
+            self.assertIn("pipeline_tag: feature-extraction\n", exported_readme)
+            self.assertIn("- universal-dependencies\n", exported_readme)
+            self.assertIn("- dependency-parsing\n", exported_readme)
+            self.assertIn("# Borg Cube\n", exported_readme)
             self.assertTrue(exported_readme.endswith(
                 readme.read_text(encoding="utf-8")
             ))

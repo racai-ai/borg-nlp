@@ -94,12 +94,32 @@ def export_hf_repo(
     readme = (package_root / "README.md").read_text(encoding="utf-8")
     (output_path / "README.md").write_text(
         "---\n"
+        "language:\n"
+        "- multilingual\n"
         "license: apache-2.0\n"
         "library_name: transformers\n"
+        "pipeline_tag: feature-extraction\n"
         "tags:\n"
-        "- borg-nlp\n"
-        "- custom-code\n"
+        "- universal-dependencies\n"
+        "- dependency-parsing\n"
+        "- pos-tagging\n"
+        "- lemmatization\n"
+        "- tokenization\n"
+        "- deberta-v3\n"
+        "- adapters\n"
         "---\n\n"
+        "# Borg Cube\n\n"
+        "This is the pipeline for the BORG Natural Language Processing "
+        "framework. For more support, visit the [official repository]"
+        "(https://github.com/racai-ai/borg-nlp) or install the standalone "
+        "`borg-nlp` package.\n\n"
+        "**Before proceeding**: Install `adapters`, `torch`, `protobuf`, "
+        "and `sentencepiece>=0.1.99`.\n\n"
+        "```python\n"
+        "from transformers import pipeline\n\n"
+        'nlp = pipeline(model="racai/borg", trust_remote_code=True)\n'
+        'result = nlp("Your input text here")\n'
+        "```\n\n"
         f"{readme}",
         encoding="utf-8",
     )
